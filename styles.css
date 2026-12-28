@@ -71,6 +71,12 @@ a{color:inherit;text-decoration:none;}
 .page-head p{color:var(--muted);font-family:var(--serif);font-style:italic;
   font-size:22px;margin:0;}
 
+/* ===== Patent pending badge ===== */
+.patent-line{margin:0 0 14px;}
+.patent{display:inline-block;font-size:11px;letter-spacing:.22em;text-transform:uppercase;
+  font-weight:600;color:var(--accent);border:1px solid var(--accent);
+  border-radius:999px;padding:5px 13px;line-height:1;font-family:var(--sans);font-style:normal;}
+
 /* ===== Product block ===== */
 .product{display:grid;grid-template-columns:1fr 1fr;gap:66px;align-items:start;
   padding:66px 0;border-top:1px solid var(--line);}
